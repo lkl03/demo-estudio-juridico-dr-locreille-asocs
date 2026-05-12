@@ -1,2 +1,7 @@
-# demo-estudio-juridico-dr-locreille-asocs
-Demo web para Estudio Jurídico Dr. Locreille &amp; Asocs. — diseñada por eterlab.
+# Estudio Jurídico Dr. Locreille & Asocs.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
